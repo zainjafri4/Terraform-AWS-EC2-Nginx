@@ -1,0 +1,21 @@
+# Terraform variable values — contains your IP, region, key name. Never commit.
+terraform.tfvars
+
+# Terraform state — contains full infrastructure detail, can include sensitive data
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files (local developer overrides, not for shared use)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json

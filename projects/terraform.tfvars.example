@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# terraform.tfvars is gitignored and will never be pushed to GitHub.
+
+aws_region    = "eu-west-2"
+
+# Ubuntu 22.04 LTS AMI — region-specific, find yours at:
+# EC2 → AMI Catalog → search "ubuntu 22.04" → filter by owner: 099720109477 (Canonical)
+ami_id        = "ami-0c02fb55956c7d316"
+
+instance_type = "t3.micro"
+
+# Name of your EC2 key pair (without .pem extension)
+key_name      = "your-key-pair-name"
+
+# Your public IP in CIDR notation — restricts SSH to your machine only.
+# Run: curl ifconfig.me   then append /32
+my_ip         = "YOUR_PUBLIC_IP/32"
